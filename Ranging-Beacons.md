@@ -18,7 +18,7 @@ protected void onCreate(Bundle savedInstanceState) {
 }
 ```
 
-Now, the code to start and stop ranging as the activity appears and disappears on screen. This too goes inside the `RangingActivity` class:
+Now, the code to start and stop ranging as the activity appears and disappears on screen. You need to implement `CBServiceListener` before connecting to service. This too goes inside the `RangingActivity` class:
 
 ```java
 @Override
